@@ -106,7 +106,7 @@ The above notes are a compilation from following resources:
 - [Attention is all you need](https://arxiv.org/abs/1706.03762)
 - [Tensorflow Transformer tutorial](https://www.tensorflow.org/tutorials/text/transformer)
 - [The illustrated Transformer](http://jalammar.github.io/illustrated-transformer/)
-- [Positional Encoding Walkthrough](https://github.com/tensorflow/examples/blob/master/community/en/position_encoding.ipynb)
+- [Positional Encoding Walk-through](https://github.com/tensorflow/examples/blob/master/community/en/position_encoding.ipynb)
 - [Hands-on ML with Scikit-learn, keras and Tensorflow](https://github.com/ageron/handson-ml2)
 
 [F1]: https://chart.apis.google.com/chart?cht=tx&chl=\text{PE}{(\text{pos},%202i)}%20=%20\sin(\text{pos}/10000^{2i/d{max}})
