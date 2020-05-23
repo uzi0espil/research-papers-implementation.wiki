@@ -1,6 +1,6 @@
 # Overview
 
-The auther of this paper propose a model that entirely depends on attention mechanism without relying on any recurrent neural network for Neural Machine Translation problems. This model can be trained significantly faster than architectures based on RNN or CNN. Additionally, the model outperforms these architectures in NMT.
+The authors of this paper propose a model that entirely depends on attention mechanism without relying on any recurrent neural network for Neural Machine Translation problems. This model can be trained significantly faster than architectures based on RNN or CNN. Additionally, the model outperforms these architectures in NMT.
 
 # Model Architecture
 
