@@ -101,6 +101,6 @@ The complete model is illustrated in the figure below:
 <img src="images/tnc.png" width=800px>
 
 
-```
+## References
 
-```
+- [Temporal Neighborhood Coding](https://openreview.net/pdf?id=8qDwejCuCN)
